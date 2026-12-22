@@ -1,0 +1,12 @@
+# Editor / operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build output (if implementation is added later)
+build/
+bin/
+obj/
+*.o
+*.exe
